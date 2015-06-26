@@ -1,0 +1,17 @@
+####How the repository work
+The repository contain 3 projects each having they own version management.
+
+##### System :  
+HexGridAPI_v.0.1.4.preAlpha  
+HexGridEditor_v.0.2.1.preAlpha
+HexGridEditorAssets_v.1.0.0.preAlpha
+
+######Explanation : 
+- InpectedProject_version.x.y.z.versionType
+- x => MAJOR version with incompatible API changes (aka : incremented if any backwards incompatible changes are introduced )
+- y => MINOR version with added functionality having backwards-compatible manner (aka : incremented if new, backwards compatible functionality is introduced)
+- z => PATCH version backwards-compatible bug fixes. (aka : ...)
+- versionType => represent the development build currently used.
+
+#####Additional info
+Versionning system is based on [Semantic Versioning 2.0.0](http://semver.org/spec/v2.0.0.html)
