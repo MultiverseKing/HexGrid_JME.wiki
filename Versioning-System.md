@@ -1,9 +1,9 @@
 ####How the repository work
 The repository contain 3 projects each having they own version management.
 
-##### System :  
+##### Projects :  
 HexGridAPI_v.0.1.4.preAlpha  
-HexGridEditor_v.0.2.1.preAlpha
+HexGridEditor_v.0.2.1.preAlpha  
 HexGridEditorAssets_v.1.0.0.preAlpha
 
 ######Explanation : 
